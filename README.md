@@ -1,3 +1,5 @@
+
+
 English | [简体中文](README_CN.md)
 
 # VAD-addon
@@ -30,7 +32,7 @@ npm install
 
 </details>
 
-## Usgae
+## Usage
 
 ### Default for node addon
 
@@ -81,4 +83,3 @@ node index.js
 ## LICENSE
 
 [MIT](LICENSE)
-
